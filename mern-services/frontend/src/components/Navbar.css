@@ -1,0 +1,78 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* Brand / Logo */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #0056b3;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+/* Links Container */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Standard Links */
+.nav-link {
+  text-decoration: none;
+  color: #4a4a4a;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #0056b3;
+}
+
+/* Base Button Styles */
+.nav-btn {
+  padding: 0.5rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Primary Button (Register) */
+.nav-btn-primary {
+  background-color: #0056b3;
+  color: #ffffff;
+}
+
+.nav-btn-primary:hover {
+  background-color: #004494;
+}
+
+/* Danger/Action Button (Logout) */
+.nav-btn-danger {
+  background-color: #fff1f0;
+  color: #d32f2f;
+  border: 1px solid #ffcdd2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-btn-danger:hover {
+  background-color: #ffebee;
+}
